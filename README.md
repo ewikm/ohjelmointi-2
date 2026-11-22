@@ -1,5 +1,7 @@
 # ohjelmointi-2
 https://github.com/ewikm/ohjelmointi-2 
+
+## Html CSS
 tehnyt html & css tehtävän, sekä palauttanut sen 
 
 ## mod 1 & 2
@@ -19,3 +21,9 @@ https://github.com/ewikm/ohjelmointi-2/tree/main/mod%2004
 tehdyt tehtävät:
 t.1(2p), 2(2p), 3(2p), 4(2p), 6(1p) ja 7(2p)
 yhteensä: 11p
+
+## mod python&flask
+https://github.com/ewikm/ohjelmointi-2/tree/main/mod%20python_flask
+tehdyt tehtävät:
+t.2(10p)
+yhteensä: 10p
