@@ -27,3 +27,9 @@ https://github.com/ewikm/ohjelmointi-2/tree/main/mod%20python_flask
 tehdyt tehtävät:
 t.2(10p)
 yhteensä: 10p
+
+## mod 5
+https://github.com/ewikm/ohjelmointi-2/tree/main/mod%2005
+tehdyt tehtävä:
+t.1(2p), t.2(3p), t.3(7p)
+yhteensä: 12p
